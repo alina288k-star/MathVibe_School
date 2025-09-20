@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MathVibe_School</title>
+  <!-- Google Fonts Pixel Style -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Press Start 2P', cursive;
+      background: #fff;
+      color: #222;
+    }
+    header {
+      padding: 30px;
+      text-align: center;
+      background: linear-gradient(90deg, #f8d6f9, #e6e6fa);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+    .meme-slider {
+      display: flex;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 20px;
+      gap: 20px;
+    }
+    .meme-slider img {
+      max-height: 300px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+    .card {
+      padding: 20px;
+      border-radius: 12px;
+      border: 2px solid #e6e6fa;
+      background: #fdfdff;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+    .card p {
+      font-size: 0.7rem;
+      line-height: 1.5;
+    }
+    .contact-form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .contact-form input, .contact-form textarea, .contact-form button {
+      font-family: 'Press Start 2P', cursive;
+      padding: 12px;
+      font-size: 0.7rem;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+    }
+    .contact-form button {
+      background: #f8d6f9;
+      cursor: pointer;
+    }
+    footer {
+      background: #e6e6fa;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.6rem;
+    }
+    img.repetitor-photo {
+      max-width: 180px;
+      border-radius: 50%;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header data-aos="fade-down">
+    <h1>MATHVIBE_SCHOOL</h1>
+    <p>онлайн-репетиторство по математике с вайбом ✨</p>
+  </header>
+
+  <!-- Мемы-слайдер -->
+  <section class="section" data-aos="fade-up">
+    <h2>📚 Математические мемы</h2>
+    <div class="meme-slider">
+      <img src="https://avatars.mds.yandex.net/i?id=842aa8f6c977a674049c4b5cf3ab74d48ed3c9f1-5222388-images-thumbs&n=13">
+      <img src="https://avatars.mds.yandex.net/i?id=ac80883bdba5eaac84d2e8dadc0081681123aaee-15429794-images-thumbs&n=13">
+      <img src="https://avatars.mds.yandex.net/i?id=0d54b0cda5d3201ff30e2bda77c58501_l-4897215-images-thumbs&n=13">
+    </div>
+  </section>
+
+  <!-- О репетиторе -->
+  <section class="section" data-aos="zoom-in">
+    <h2>👩‍🏫 О репетиторе</h2>
+    <img class="https://drive.google.com/file/d/1fXF6s3WLOwCPmONw-u9o4rRzfvpLGK5Q/view?usp=sharing"="Репетитор">
+    <p>Привет! Я Катя - тот самый репетитор, который поможет тебе добиться цели.</p>
+    <p>Найду с тобой общий язык и помогу полюбить математику!<p>
+    <p>Вайб и мемчики - залог успеха </p>
+  </section>
+
+  <!-- Цены и форматы -->
+  <section class="section" data-aos="fade-left">
+    <h2>💸 Форматы и цены</h2>
+    <div class="cards">
+      <div class="card" data-aos="flip-left">
+        <h3>Индивидуальное занятие</h3>
+        <p>1000 руб / 1 час.<br>Онлайн, в удобное время.<br>Устраняем пробелы и двигаемся вперёд 🚀</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <h3>Пакет 4 занятия</h3>
+        <p>Со скидкой!<br>Подходит для быстрой подготовки к контрольной.</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <h3>Пакет 8 занятий</h3>
+        <p>Больше занятий — больше результат.<br>Оптимально для системного прогресса.</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <h3>Пакет 10 занятий</h3>
+        <p>Максимум выгоды и прокачки.<br>Идеально для подготовки к экзаменам или олимпиадам.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ценность занятий -->
+  <section class="section" data-aos="fade-right">
+    <h2>🔥 Почему именно MathVibe?</h2>
+    <p>✔ Современный подход, понятный язык.<br>
+       ✔ Индивидуальный план под каждого.<br>
+       ✔ Учимся без стресса, с мемами и вайбом.<br>
+       ✔ Реальные результаты: от «ничего не понимаю» до «могу всё решить».
+    </p>
+  </section>
+
+  <!-- Контакты -->
+  <section class="section" data-aos="zoom-in-up">
+    <h2>📩 Запишись прямо сейчас</h2>
+    <form class="contact-form" action="https://formspree.io/f/mnqebjpr" method="POST">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="email" name="email" placeholder="Ваш email" required>
+      <textarea name="message" rows="4" placeholder="Ваше сообщение"></textarea>
+      <button type="submit">Отправить</button>
+    </form>
+  </section>
+
+  <footer data-aos="fade-up">
+    <p>© 2025 MathVibe_School — сделаем математику стильной 📐</p>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>
